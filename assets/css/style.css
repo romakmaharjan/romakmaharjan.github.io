@@ -19,6 +19,12 @@ body {
 
 .bg-custom-dark {
   background-color: #212529 !important; /* A light black color */
+  color: white !important; /* Set all text inside to white */
+}
+
+.bg-custom-dark .navbar-brand,
+.bg-custom-dark .nav-link {
+  color: white !important; /* Specific for brand and nav links */
 }
 
 .nav-link:hover {
