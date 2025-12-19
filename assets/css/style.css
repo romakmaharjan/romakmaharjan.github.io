@@ -41,6 +41,12 @@ main {
   position: relative;
   z-index: 1;
   flex-grow: 1; /* Allow main content to grow and push footer down */
+  color: white; /* Set default text color for main content to white */
+}
+
+main h1,
+main p.lead {
+  color: white; /* Ensure headings and lead paragraphs are white */
 }
 
 footer {
