@@ -20,6 +20,7 @@ body {
 main, footer {
   position: relative;
   z-index: 1;
+  margin-bottom: 3rem;
 }
 
 .project-card {

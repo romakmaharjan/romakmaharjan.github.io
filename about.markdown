@@ -18,7 +18,7 @@ title: About Me
   </div>
   <div class="col-md-4">
     <div class="card bg-dark">
-      <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/media/f5d5937c9f2c79ff57954939b4f23bba/programmer.gif" alt="IT Enthusiast Animation" class="img-fluid rounded">
+      <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="IT Enthusiast Animation" class="img-fluid rounded">
     </div>
   </div>
 </div>
