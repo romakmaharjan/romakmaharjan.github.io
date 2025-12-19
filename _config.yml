@@ -1,0 +1,9 @@
+title: My Portfolio
+author: Your Name
+description: >-
+  A modern, responsive portfolio to showcase my work.
+
+# Collections
+collections:
+  projects:
+    output: true
