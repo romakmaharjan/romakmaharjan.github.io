@@ -17,12 +17,13 @@ body {
   z-index: -1;
 }
 
+/* Ensure header and footer are truly transparent */
 header, footer {
   background-color: transparent !important;
 }
 
 .nav-link:hover {
-  color: #cccccc !important; /* Lighter gray on hover */
+  color: #006400 !important; /* Dark green on hover */
 }
 
 main, footer {
