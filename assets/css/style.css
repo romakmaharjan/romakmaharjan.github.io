@@ -1,7 +1,13 @@
 ---
 ---
+html, body {
+  height: 100%;
+}
+
 body {
     font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
 }
 
 #particles-js {
@@ -31,10 +37,15 @@ body {
   color: #006400 !important; /* Dark green on hover */
 }
 
-main, footer {
+main {
   position: relative;
   z-index: 1;
-  margin-bottom: 3rem;
+  flex-grow: 1; /* Allow main content to grow and push footer down */
+}
+
+footer {
+  position: relative;
+  z-index: 1;
 }
 
 .project-card {
