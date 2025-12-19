@@ -17,6 +17,14 @@ body {
   z-index: -1;
 }
 
+header, footer {
+  background-color: transparent !important;
+}
+
+.nav-link:hover {
+  color: #cccccc !important; /* Lighter gray on hover */
+}
+
 main, footer {
   position: relative;
   z-index: 1;
