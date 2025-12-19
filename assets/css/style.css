@@ -17,9 +17,8 @@ body {
   z-index: -1;
 }
 
-/* Ensure header and footer are truly transparent */
-header, footer {
-  background-color: transparent !important;
+.bg-custom-dark {
+  background-color: #212529 !important; /* A light black color */
 }
 
 .nav-link:hover {
