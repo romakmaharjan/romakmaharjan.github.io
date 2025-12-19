@@ -16,6 +16,14 @@
     {% include footer.html %}
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
     <script src="{{ "/assets/js/particles.min.js" | relative_url }}"></script>
+    <script>
+      /* particlesJS.load(@dom-id, @path-json, @callback (optional)); */
+      particlesJS.load('particles-js', '{{ "/assets/js/particles-config.json" | relative_url }}', function() {
+        console.log('callback - particles.js config loaded');
+      });
+    </script>
     <script src="{{ "/assets/js/app.js" | relative_url }}"></script>
+    <script src="https://unpkg.com/typeit@8.7.1/dist/index.umd.js"></script>
+    <script src="{{ "/assets/js/typewriter.js" | relative_url }}"></script>
   </body>
 </html>

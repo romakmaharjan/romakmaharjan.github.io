@@ -11,6 +11,9 @@ body {
   top: 0;
   left: 0;
   background-color: #343a40;
+  background-image: url('https://images.unsplash.com/photo-1510511459019-5fda77242c75?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+  background-size: cover;
+  background-position: center;
   z-index: -1;
 }
 
@@ -21,4 +24,25 @@ main, footer {
 
 .project-card {
     margin-bottom: 2rem;
+}
+
+
+.ti-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 3.2rem;
+  background-color: white;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
 }
