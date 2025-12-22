@@ -78,3 +78,29 @@ footer {
     opacity: 0;
   }
 }
+
+.btn-gemini-1 {
+  background-image: linear-gradient(to right, #007bff, #6610f2); /* Blue to Indigo */
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-gemini-1:hover {
+  background-image: linear-gradient(to right, #6610f2, #007bff); /* Reverse for hover effect */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-gemini-2 {
+  background-image: linear-gradient(to right, #28a745, #20c997); /* Green to Teal */
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-gemini-2:hover {
+  background-image: linear-gradient(to right, #20c997, #28a745); /* Reverse for hover effect */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
